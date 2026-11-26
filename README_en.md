@@ -24,7 +24,7 @@ Since 2019, she has been devoting her research to issues of employment, work and
 
 # Publications 
 
-- Rieucau G., Laussu J., Jolivet A., Légé Ph. (forthcoming) "[Ecological work: Insights from reuse and repair activities in France](https://www.sciencedirect.com/science/article/pii/S1462901126001504)", _Environmental Science & Policy_. Vol. 183
+- Rieucau G., Laussu J., Jolivet A., Légé Ph. (2026) "[Ecological work: Insights from reuse and repair activities in France](https://www.sciencedirect.com/science/article/pii/S1462901126001504)", _Environmental Science & Policy_. Vol. 183
 
 - Rieucau, G., Bailly, F., Balech, S. (2026) "Le travail des agents territoriaux pour l'action publique environnementale", _Développement durable et territoires_. Vol. 17, n°2
 
