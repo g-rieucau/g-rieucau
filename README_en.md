@@ -30,6 +30,8 @@ Since 2019, she has been devoting her research to issues of employment, work and
 
 - Drouilleau, F., Gasquet, C., Rieucau, G. (Eds) (2026) «[Travailler et se former pour répondre à la crise climatique»](https://www.cereq.fr/travailler-et-se-former-pour-repondre-la-crise-climatique) ». Céreq Essentiels, OpenEdition Books
 
+- Cottel, H., Larquier (de), G., Rieucau, G. (2026), "Que fait la transition écologique au travail des agent·e·s des cantines ?", In : 80 ans de la Sécu : que célèbre-t-on ?, éd. par Alles (L.) et al.,  XLVes journées de l’Association d’Économie Sociale, Éditions Campus Ouvert, p. 315-336.
+
 - Rieucau, G. and Larquier (de), G. (2025). « [Labour Market Coordination and Valuation: Convention Theory of Matching and Recruitment](https://conventions.hypotheses.org/26556) ».  in Rainer Diaz-Bone & Guillemette de Larquier (eds.), _Handbook of economics and sociology of conventions_. Cham: Springer, Online first.
 
 - Rieucau G., Laussu J., Jolivet A., Brunet C., Lege Ph., Celle S., Guyon T., Longuet S., Tran VH., Larquier de G. (2024), «  [Construire les métiers et les emplois de la transition écologique et sociale](https://ceet.cnam.fr/publications/rapports-de-recherche/construire-les-metiers-et-les-emplois-de-la-transition-ecologique-et-sociale-1506074.kjsp?RH=1507626803290)] », rapport final pour l’ADEME, rapport de Recherches du CEET n°113 
