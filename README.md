@@ -25,7 +25,11 @@ Depuis 2019, elle consacre ses travaux de recherches aux problématiques de l'em
 
 - Rieucau G., Laussu J., Jolivet A., Légé Ph. (2026) " [Ecological work: Insights from reuse and repair activities in France](https://www.sciencedirect.com/science/article/pii/S1462901126001504)", _Environmental Science & Policy_. Vol. 183
 
+- Rieucau, G., Bailly, F., Balech, S. (2026) "Le travail des agents territoriaux pour l'action publieque environnementale", _Développement durable et territoires_. Vol. 17, n°2
+
 - Drouilleau, F., Gasquet, C., Rieucau, G. (Eds) (2026) « [Travailler et se former pour répondre à la crise climatique»](https://www.cereq.fr/travailler-et-se-former-pour-repondre-la-crise-climatique)». Céreq Essentiels, OpenEdition Books
+
+- Cottel, H., Larquier (de), G., Rieucau, G. (2026), "Que fait la transition écologique au travail des agent·e·s des cantines ?, Actes des journées de l'AES.
   
 - Rieucau, G. and Larquier (de), G. (2025). « [Labour Market Coordination and Valuation: Convention Theory of Matching and Recruitment](https://conventions.hypotheses.org/26556) ».  in Rainer Diaz-Bone & Guillemette de Larquier (eds.), _Handbook of economics and sociology of conventions_. Cham: Springer, Online first.
 
